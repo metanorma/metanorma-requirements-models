@@ -325,8 +325,8 @@ diagram OGCModSpec {
   association {
     owner_type aggregation
     member_type direct
-    owner StandardizationTargetType#targetType 1
-    member RequirementsClass# [0..*]
+    owner StandardizationTargetType#targetType [1]
+    member RequirementsClass [0..*]
   }
 
   //association {

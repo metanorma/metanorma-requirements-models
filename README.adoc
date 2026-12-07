@@ -53,10 +53,20 @@ The Metanorma requirement models support encoding of machine-executable code
 within a requirement.
 
 .Metanorma requirement models in UML
-image::images/requirements.png[]
+image::images/requirements.svg[]
 
 .OGC ModSpec models in UML
-image::images/ogc-modspec.png[]
+image::images/ogc-modspec.svg[]
+
+The diagrams are rendered from the views with the lutaml-diagram ELK
+renderer (no graphviz):
+
+[source,sh]
+----
+bundle install
+bundle exec lutaml-lml generate views/requirements.lutaml --layout elk -o images/requirements.svg -t svg
+bundle exec lutaml-lml generate views/ogc-modspec.lutaml --layout elk -o images/ogc-modspec.svg -t svg
+----
 
 
 === Metanorma requirement models
