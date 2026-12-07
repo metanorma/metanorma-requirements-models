@@ -4,3 +4,7 @@ source "https://rubygems.org"
 
 gem "lutaml"
 gem "lutaml-uml"
+# diagram rendering via the lutaml-lml CLI (ELK SVG output)
+gem "lutaml-diagram", "~> 0.1.0"
+# Ruby 4.0 dropped logger from the default gems; the elkrb layout gem requires it at load time
+gem "logger"
